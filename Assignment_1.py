@@ -116,10 +116,10 @@ from itertools import product
 
 
 # 8 -  Take the radius (r) as user input and print the area.
-# Use the formula: Area = π * r (value of π = 3.14)
+# Use the formula: Area = π * r² (value of π = 3.14)
 #  ANSWERS :-
-# r = int(input("Enter a radius: "))
-# a = math.pi * (r**r)
+# r = float(input("Enter a radius: "))
+# a = math.pi * (r**2)
 # Area = float(a)
 # print(Area)
 
